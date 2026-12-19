@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "description": "Baseline candidate generated from a code-first Omega agent.",
+      "id": "amazon-nexusai-assistant-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "agentId": "amazon-nexusai-assistant",
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "role": "baseline"
+          }
+        }
+      },
+      "spec": "../agents/amazon-nexusai-assistant.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedScenarios": 0,
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "evalSuites": [
+    "../evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.json"
+  ],
+  "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "agentId": "amazon-nexusai-assistant",
+        "bundleId": "amazon-nexusai-assistant-framework",
+        "optimizer": "agent"
+      }
+    }
+  }
+}

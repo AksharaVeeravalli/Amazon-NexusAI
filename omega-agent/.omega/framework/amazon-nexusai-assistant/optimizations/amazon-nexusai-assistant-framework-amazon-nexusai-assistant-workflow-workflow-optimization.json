@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/amazon-nexusai-assistant.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/amazon-nexusai-assistant.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "amazon-nexusai-assistant-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "role": "baseline",
+            "workflowId": "amazon-nexusai-assistant-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/amazon-nexusai-assistant-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "amazon-nexusai-assistant-framework",
+        "optimizer": "workflow",
+        "workflowId": "amazon-nexusai-assistant-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.json"
+  ]
+}

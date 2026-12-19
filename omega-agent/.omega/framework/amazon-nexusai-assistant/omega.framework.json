@@ -1,0 +1,437 @@
+{
+  "files": [
+    {
+      "artifactId": "agent_spec_amazon-nexusai-assistant-json",
+      "fingerprint": "fnv1a64:3135a1f8f5fa3eb0",
+      "id": "amazon-nexusai-assistant",
+      "kind": "agent_spec",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "amazon-nexusai-assistant",
+            "kind": "agent_spec"
+          }
+        }
+      },
+      "path": ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/agents/amazon-nexusai-assistant.json"
+    },
+    {
+      "artifactId": "workflow_amazon-nexusai-assistant-workflow-json",
+      "fingerprint": "fnv1a64:40ba82a21105492d",
+      "id": "amazon-nexusai-assistant-workflow",
+      "kind": "workflow",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "amazon-nexusai-assistant-workflow",
+            "kind": "workflow"
+          }
+        }
+      },
+      "path": ".omega/framework/amazon-nexusai-assistant/workflows/amazon-nexusai-assistant-workflow.json",
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/workflows/amazon-nexusai-assistant-workflow.json"
+    },
+    {
+      "artifactId": "eval_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval-json",
+      "fingerprint": "fnv1a64:4e6516dd9ef99eb0",
+      "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval",
+      "kind": "eval_suite",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval",
+            "kind": "eval_suite"
+          }
+        }
+      },
+      "path": ".omega/framework/amazon-nexusai-assistant/evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.json",
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.json"
+    },
+    {
+      "artifactId": "eval_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval-json",
+      "fingerprint": "fnv1a64:fd8b5a71ad67551a",
+      "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval",
+      "kind": "workflow_eval_suite",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval",
+            "kind": "workflow_eval_suite"
+          }
+        }
+      },
+      "path": ".omega/framework/amazon-nexusai-assistant/workflow-evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.json",
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/workflow-evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.json"
+    },
+    {
+      "artifactId": "custom_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization-json",
+      "fingerprint": "fnv1a64:f8cbb77a6cd19d83",
+      "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization",
+      "kind": "agent_optimization_plan",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization",
+            "kind": "agent_optimization_plan"
+          }
+        }
+      },
+      "path": ".omega/framework/amazon-nexusai-assistant/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.json",
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.json"
+    },
+    {
+      "artifactId": "custom_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization-json",
+      "fingerprint": "fnv1a64:5254c02a0218cc04",
+      "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization",
+      "kind": "workflow_optimization_plan",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization",
+            "kind": "workflow_optimization_plan"
+          }
+        }
+      },
+      "path": ".omega/framework/amazon-nexusai-assistant/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.json",
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.json"
+    }
+  ],
+  "id": "amazon-nexusai-assistant-framework",
+  "metadata": {
+    "category": "enterprise",
+    "omega": {
+      "framework": {
+        "agents": 1,
+        "bundleId": "amazon-nexusai-assistant-framework",
+        "evalSuites": 1,
+        "files": 6,
+        "manifest": "omega.framework",
+        "optimizationPlans": 2,
+        "releaseArtifacts": 6,
+        "releaseCommandPlan": {
+          "bundleId": "amazon-nexusai-assistant-framework",
+          "command": "omega",
+          "commands": [
+            {
+              "args": [
+                "omega",
+                "framework",
+                "check",
+                ".omega/framework/amazon-nexusai-assistant/omega.framework.json",
+                "--json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-framework-check",
+              "label": "Check framework bundle",
+              "metadata": {
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "kind": "framework_check"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework.framework-check.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework.framework-check.json"
+            },
+            {
+              "args": [
+                "omega",
+                "eval",
+                "--spec",
+                ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+                "--suite",
+                ".omega/framework/amazon-nexusai-assistant/evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+                ".omega/framework/amazon-nexusai-assistant/evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval-eval",
+              "label": "Run agent eval amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval",
+              "metadata": {
+                "agentId": "amazon-nexusai-assistant",
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "evalSuiteId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval",
+                "kind": "agent_eval"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.eval.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.eval.json"
+            },
+            {
+              "args": [
+                "omega",
+                "workflow",
+                "eval",
+                ".omega/framework/amazon-nexusai-assistant/workflows/amazon-nexusai-assistant-workflow.json",
+                "--suite",
+                ".omega/framework/amazon-nexusai-assistant/workflow-evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/amazon-nexusai-assistant/workflows/amazon-nexusai-assistant-workflow.json",
+                ".omega/framework/amazon-nexusai-assistant/workflow-evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval-workflow-eval",
+              "label": "Run workflow eval amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval",
+              "metadata": {
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "evalSuiteId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval",
+                "kind": "workflow_eval",
+                "workflowId": "amazon-nexusai-assistant-workflow"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.workflow-eval.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.workflow-eval.json"
+            },
+            {
+              "args": [
+                "omega",
+                "optimize",
+                "--plan",
+                ".omega/framework/amazon-nexusai-assistant/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/amazon-nexusai-assistant/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization-optimization",
+              "label": "Run agent optimization amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization",
+              "metadata": {
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "kind": "agent_optimization",
+                "optimizationPlanId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.optimization.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.optimization.json"
+            },
+            {
+              "args": [
+                "omega",
+                "workflow",
+                "optimize",
+                "--plan",
+                ".omega/framework/amazon-nexusai-assistant/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/amazon-nexusai-assistant/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization-optimization",
+              "label": "Run workflow optimization amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization",
+              "metadata": {
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "kind": "workflow_optimization",
+                "optimizationPlanId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.workflow-optimization.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.workflow-optimization.json"
+            },
+            {
+              "args": [
+                "omega",
+                "release",
+                "create",
+                "--spec",
+                ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+                "--store",
+                ".omega/releases.json",
+                "--policy",
+                "{\"id\":\"framework-agent-release\",\"requireContract\":true,\"requireContractPolicy\":true,\"requireFrameworkCheck\":true,\"requireEvalPass\":true,\"requireOptimizationEvidence\":true,\"requireManualApproval\":false,\"allowWarnings\":false}",
+                "--framework-check-result",
+                ".omega/framework/amazon-nexusai-assistant-framework.framework-check.json",
+                "--eval-result",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.eval.json",
+                "--optimization-result",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+                ".omega/framework/amazon-nexusai-assistant-framework.framework-check.json",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.eval.json",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.optimization.json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization-release",
+              "label": "Create governed agent release amazon-nexusai-assistant",
+              "metadata": {
+                "agentId": "amazon-nexusai-assistant",
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "kind": "agent_release",
+                "optimizationPlanId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.release.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.release.json"
+            },
+            {
+              "args": [
+                "omega",
+                "release",
+                "create",
+                "--spec",
+                ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+                "--store",
+                ".omega/releases.json",
+                "--policy",
+                "{\"id\":\"framework-workflow-release\",\"requireContract\":true,\"requireContractPolicy\":true,\"requireFrameworkCheck\":true,\"requireWorkflowEvalPass\":true,\"requireWorkflowOptimizationEvidence\":true,\"requireWorkflowCommunicationProfileEvidence\":false,\"requireWorkflowCommunicationPolicyEvidence\":false,\"requireManualApproval\":false,\"allowWarnings\":false}",
+                "--framework-check-result",
+                ".omega/framework/amazon-nexusai-assistant-framework.framework-check.json",
+                "--workflow-eval-result",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.workflow-eval.json",
+                "--workflow-optimization-result",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.workflow-optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/amazon-nexusai-assistant/agents/amazon-nexusai-assistant.json",
+                ".omega/framework/amazon-nexusai-assistant-framework.framework-check.json",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.workflow-eval.json",
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.workflow-optimization.json"
+              ],
+              "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization-release",
+              "label": "Create governed workflow release amazon-nexusai-assistant-workflow",
+              "metadata": {
+                "agentId": "amazon-nexusai-assistant",
+                "autoWorkflowCommunicationPolicy": false,
+                "bundleId": "amazon-nexusai-assistant-framework",
+                "kind": "workflow_release",
+                "optimizationPlanId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization",
+                "protocolEvolutionRequired": false,
+                "workflowId": "amazon-nexusai-assistant-workflow"
+              },
+              "produces": [
+                ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.release.json"
+              ],
+              "stdoutPath": ".omega/framework/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.release.json"
+            }
+          ],
+          "id": "amazon-nexusai-assistant-framework-release-command-plan",
+          "stores": {
+            "releaseStore": ".omega/releases.json",
+            "workflowCommunicationPolicyStore": ".omega/workflow-communication-policies.json"
+          }
+        },
+        "source": "@omega/core/framework",
+        "workflowEvalSuites": 1,
+        "workflows": 1
+      }
+    },
+    "omegaSchemaArtifactKind": "framework_bundle",
+    "omegaSchemaVersion": "2026-05-25",
+    "signals": [
+      "governed"
+    ],
+    "source": "omega.init"
+  },
+  "name": "Amazon NexusAI Assistant Framework Bundle",
+  "releaseArtifacts": [
+    {
+      "fingerprint": "fnv1a64:3135a1f8f5fa3eb0",
+      "id": "agent_spec_amazon-nexusai-assistant-json",
+      "kind": "agent_spec",
+      "metadata": {
+        "agentId": "amazon-nexusai-assistant",
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "contentType": "application/json"
+          }
+        }
+      },
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/agents/amazon-nexusai-assistant.json"
+    },
+    {
+      "fingerprint": "fnv1a64:40ba82a21105492d",
+      "id": "workflow_amazon-nexusai-assistant-workflow-json",
+      "kind": "workflow",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "contentType": "application/json"
+          }
+        },
+        "workflowId": "amazon-nexusai-assistant-workflow"
+      },
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/workflows/amazon-nexusai-assistant-workflow.json"
+    },
+    {
+      "fingerprint": "fnv1a64:4e6516dd9ef99eb0",
+      "id": "eval_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval-json",
+      "kind": "eval",
+      "metadata": {
+        "evalSuiteId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval",
+        "evaluator": "agent",
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "contentType": "application/json"
+          }
+        }
+      },
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval.json"
+    },
+    {
+      "fingerprint": "fnv1a64:fd8b5a71ad67551a",
+      "id": "eval_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval-json",
+      "kind": "eval",
+      "metadata": {
+        "evalSuiteId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval",
+        "evaluator": "workflow",
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "contentType": "application/json"
+          }
+        }
+      },
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/workflow-evals/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-eval.json"
+    },
+    {
+      "fingerprint": "fnv1a64:a2afea5d6296f229",
+      "id": "custom_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization-json",
+      "kind": "custom",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "contentType": "application/json"
+          }
+        },
+        "optimizationPlanId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization",
+        "optimizer": "agent"
+      },
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-optimization.json"
+    },
+    {
+      "fingerprint": "fnv1a64:6fee870b0f5b241d",
+      "id": "custom_amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization-json",
+      "kind": "custom",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "contentType": "application/json"
+          }
+        },
+        "optimizationPlanId": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization",
+        "optimizer": "workflow"
+      },
+      "uri": "omega://framework/amazon-nexusai-assistant-framework/optimizations/amazon-nexusai-assistant-framework-amazon-nexusai-assistant-workflow-workflow-optimization.json"
+    }
+  ]
+}

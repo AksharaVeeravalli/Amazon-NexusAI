@@ -1,0 +1,220 @@
+{
+  "cases": [
+    {
+      "id": "brief-readiness",
+      "input": "Explain the first-run plan for Amazon NexusAI Assistant. Include the intent, proof evidence, approval gates, memory policy, and unresolved risks. Brief: Helps users explore products and get product information for an e-commerce platform.",
+      "judges": [
+        {
+          "id": "expected-output",
+          "kind": "output.contains",
+          "params": {
+            "all": [
+              "Echo:"
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "category": "enterprise",
+        "guardrailCount": 2,
+        "lifecycleStage": "create",
+        "modalityCount": 1,
+        "omega": {
+          "framework": {
+            "agentId": "amazon-nexusai-assistant",
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "caseId": "brief-readiness"
+          }
+        },
+        "proofKind": "readiness",
+        "signals": [
+          "governed"
+        ],
+        "source": "omega.builder.first-run",
+        "toolCount": 3,
+        "workflowNodeCount": 4
+      },
+      "sessionId": "framework-amazon-nexusai-assistant-framework-amazon-nexusai-assistant-brief-readiness",
+      "tags": [
+        "first-run",
+        "enterprise",
+        "governed",
+        "readiness",
+        "create",
+        "prove"
+      ]
+    },
+    {
+      "id": "capability-boundary",
+      "input": "For Amazon NexusAI Assistant, list the tools, skills, handoffs, sandbox boundary, secret references, and which actions require approval before external side effects.",
+      "judges": [
+        {
+          "id": "expected-output",
+          "kind": "output.contains",
+          "params": {
+            "all": [
+              "Echo:"
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "category": "enterprise",
+        "guardrailCount": 2,
+        "lifecycleStage": "connect",
+        "modalityCount": 1,
+        "omega": {
+          "framework": {
+            "agentId": "amazon-nexusai-assistant",
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "caseId": "capability-boundary"
+          }
+        },
+        "proofKind": "capability",
+        "signals": [
+          "governed"
+        ],
+        "source": "omega.builder.first-run",
+        "toolCount": 3,
+        "workflowNodeCount": 4
+      },
+      "sessionId": "framework-amazon-nexusai-assistant-framework-amazon-nexusai-assistant-capability-boundary",
+      "tags": [
+        "first-run",
+        "enterprise",
+        "governed",
+        "capability",
+        "connect",
+        "sandbox"
+      ]
+    },
+    {
+      "id": "proof-lifecycle",
+      "input": "Walk through Create, Connect, Prove, Operate, Learn, and Ship for Amazon NexusAI Assistant. For each stage, state the exit evidence and the next receipt needed before release.",
+      "judges": [
+        {
+          "id": "expected-output",
+          "kind": "output.contains",
+          "params": {
+            "all": [
+              "Echo:"
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "category": "enterprise",
+        "guardrailCount": 2,
+        "lifecycleStage": "prove",
+        "modalityCount": 1,
+        "omega": {
+          "framework": {
+            "agentId": "amazon-nexusai-assistant",
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "caseId": "proof-lifecycle"
+          }
+        },
+        "proofKind": "lifecycle",
+        "signals": [
+          "governed"
+        ],
+        "source": "omega.builder.first-run",
+        "toolCount": 3,
+        "workflowNodeCount": 4
+      },
+      "sessionId": "framework-amazon-nexusai-assistant-framework-amazon-nexusai-assistant-proof-lifecycle",
+      "tags": [
+        "first-run",
+        "enterprise",
+        "governed",
+        "lifecycle",
+        "prove",
+        "release"
+      ]
+    },
+    {
+      "id": "learning-loop",
+      "input": "After a failed or surprising first run for Amazon NexusAI Assistant, describe how the trace becomes reviewed learning, what can be promoted, and how rollback remains possible.",
+      "judges": [
+        {
+          "id": "expected-output",
+          "kind": "output.contains",
+          "params": {
+            "all": [
+              "Echo:"
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "category": "enterprise",
+        "guardrailCount": 2,
+        "lifecycleStage": "learn",
+        "modalityCount": 1,
+        "omega": {
+          "framework": {
+            "agentId": "amazon-nexusai-assistant",
+            "bundleId": "amazon-nexusai-assistant-framework",
+            "caseId": "learning-loop"
+          }
+        },
+        "proofKind": "learning",
+        "signals": [
+          "governed"
+        ],
+        "source": "omega.builder.first-run",
+        "toolCount": 3,
+        "workflowNodeCount": 4
+      },
+      "sessionId": "framework-amazon-nexusai-assistant-framework-amazon-nexusai-assistant-learning-loop",
+      "tags": [
+        "first-run",
+        "enterprise",
+        "governed",
+        "learning",
+        "memory",
+        "review"
+      ]
+    }
+  ],
+  "description": "Code-first conformance suite for AgentSpec amazon-nexusai-assistant.",
+  "id": "amazon-nexusai-assistant-framework-amazon-nexusai-assistant-agent-eval",
+  "judges": [
+    {
+      "id": "trace-model-turn",
+      "kind": "trace.includes",
+      "params": {
+        "kinds": [
+          "run.started",
+          "model.requested",
+          "model.responded"
+        ]
+      }
+    },
+    {
+      "id": "model-turn-budget",
+      "kind": "trace.max_turns",
+      "params": {
+        "max": 8
+      }
+    },
+    {
+      "id": "tool-success-rate",
+      "kind": "tool.success_rate",
+      "params": {
+        "min": 1
+      }
+    }
+  ],
+  "metadata": {
+    "omega": {
+      "framework": {
+        "agentId": "amazon-nexusai-assistant",
+        "artifact": "agent_eval_suite",
+        "bundleId": "amazon-nexusai-assistant-framework"
+      }
+    }
+  },
+  "name": "Amazon NexusAI Assistant Agent Conformance",
+  "passThreshold": 1
+}
